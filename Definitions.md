@@ -7,7 +7,8 @@ Admission method left(1) = '2',  e.g. 21 or 2A
  .1 indicates 'with ketoacidosis', therefore: E101, E111, E121, E131, E141.
 
 
-|:Title-----|Next column|
-|-----------| 2|
+|:Title|:Next column|
+|-----------|
+|Thing| 2|
 |Something|----|
 
