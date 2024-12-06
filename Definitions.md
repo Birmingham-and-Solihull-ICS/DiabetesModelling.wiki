@@ -8,7 +8,7 @@ Admission method left(1) = '2',  e.g. 21 or 2A
 
 
 |:Title|:Next column|
-|-----------|
+|------|-----|
 |Thing| 2|
 |Something|----|
 
