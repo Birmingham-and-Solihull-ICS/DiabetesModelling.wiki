@@ -11,11 +11,14 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 * Ethnicity (categorical)
 * HbA1C  (categorical with a threshold or continuous)
  
-For admitted patients: last before admission in the time period
-For non-admitted patients: last in the time period
+> For admitted patients: last before admission in the time period
+> For non-admitted patients: last in the time period
 
 # Predictors to use later:
 * BMI (categorical: underweight/normal/overweight/obese)
+* BP (categorical: above/below)
 * Smoking status
-* Care process (number)
-* T
+* Insulin method (insulin pump yes/no)
+* Care process (how many conducted-time period?)
+* Treatment target (how many conducted-time period?)
+* Diabetes duration
