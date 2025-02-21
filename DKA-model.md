@@ -20,7 +20,7 @@ _RW/Chris_
 * 5 groups
 * Unknowns ? (separate category of unknown)
 ### HbA1C  (categorical with a threshold or continuous) 
-_Siti/Jolene-done distrribution_
+_Siti/Jolene-done distribution_
 * For admitted patients: last before admission in the time period
 * For non-admitted patients: last in the time period
 * Continuous
