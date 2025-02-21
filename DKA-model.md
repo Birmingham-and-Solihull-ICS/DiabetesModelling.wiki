@@ -13,7 +13,8 @@ _Siti/Jolene-done distribution_
 * Unknowns ? (separate category of unknown)
 ### IMD Quintile (categorical) 
 _Siti/Jolene_
-### Gender (categorical) _Siti/Jolene_
+### Gender (categorical)
+_Siti/Jolene_
 ### Ethnicity (categorical) 
 _RW/Chris_
 * 5 groups
