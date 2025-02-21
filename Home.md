@@ -6,7 +6,7 @@ This repository is a collaborative project from modelling Diabetic Ketoacidosis,
 
 ## Model details:
 
-__Outcome: __ Emergency Admission to hospital, with a primary diagnosis of diabetic ketoacidosis.
+__Outcome:__ Emergency Admission to hospital, with a primary diagnosis of diabetic ketoacidosis.
 __Predictors:__ To be examined from the National Diabetes Audit (NDA) dataset, to include age, sex, ethnic group and deprivation groups as minimum.
 
 __Exposure:__ Patient entered into the National Diabetes Audit with Type I diabetes.
