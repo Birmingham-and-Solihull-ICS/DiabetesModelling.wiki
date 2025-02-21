@@ -1,12 +1,17 @@
 # Cohort:
-NDA patients, type 1 diabetes
+NDA patients, type 1 diabetes 2022-23Q4
 
 # Outcome: 
-Categorical yes/No: Have they had an emergency admission with DKA as a primary diagnosis in the admitting episode?
+Categorical yes/No: Have they had an emergency admission with DKA as a primary diagnosis in the admitting episode (1st April 2023- 31st March 2024)?
 
 # Predictors to use now:
-* Age (categorical or continuous/age groups)
+* Age (categorical (age group) or continuous)
 * IMD Quintile (categorical)
 * Gender (categorical)
 * Ethnicity (categorical)
 * HbA1C  (categorical with a threshold or continuous)
+
+# Predictors to use later:
+* BMI
+* Smoking status
+* Care process (number)
