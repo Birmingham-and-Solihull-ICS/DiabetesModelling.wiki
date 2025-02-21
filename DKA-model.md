@@ -23,7 +23,11 @@ _Siti/Jolene_
 * For admitted patients: last before admission in the time period
 * For non-admitted patients: last in the time period
 * Continuous
-* Categorical : Normal- Below 5.7% / Prediabetes- 5.7% to 6.4% / Diabetes- 6.5% or above / Unknowns ? (separate category of unknown)
+* Categorical : 
+
+> Percentage: Normal- Below 5.7% / Prediabetes- 5.7% to 6.4% / Diabetes- 6.5% or above / Unknowns ? (separate category of unknown).
+
+> Value: The optimal range for HbA1c is between 30 to 35mmol/mol. Under 39mmol/mol is considered normal. 39 to 47mmol/mol is pre-diabetic. 48mmol/mol and above is diabetic
 
 
 # Predictors to use later:
