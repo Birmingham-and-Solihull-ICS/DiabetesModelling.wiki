@@ -22,3 +22,4 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 * Care process (how many conducted-time period?)
 * Treatment target (how many conducted-time period?)
 * Diabetes duration
+* Comorbidities (CVD/SMI...etc)
