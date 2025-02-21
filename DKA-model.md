@@ -10,8 +10,12 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 * Gender (categorical)
 * Ethnicity (categorical)
 * HbA1C  (categorical with a threshold or continuous)
+ 
+For admitted patients: last before admission in the time period
+For non-admitted patients: last in the time period
 
 # Predictors to use later:
-* BMI
+* BMI (categorical: underweight/normal/overweight/obese)
 * Smoking status
 * Care process (number)
+* T
