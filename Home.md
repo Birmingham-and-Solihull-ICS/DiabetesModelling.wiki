@@ -23,4 +23,5 @@ __Predictors:__ National Diabetes Audit (NDA)
 ## Time Period:
 
 __Exposure:__ In the NDA for 2023/24, EQ4.
+
 __Outcome :__ In the APC for 2023/24.
