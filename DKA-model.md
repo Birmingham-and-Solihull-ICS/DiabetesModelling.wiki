@@ -6,15 +6,21 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 
 # Predictors to use now:
 ###  Age (categorical (age group) or continuous)
+* 5 years age bands
+* 10 years age bands
+* 5 years age bands up to 65, then 65+ 
+* Unknowns ? (separate category of unknown)
 ### IMD Quintile (categorical)
 ### Gender (categorical)
 ### Ethnicity (categorical)
+* 5 groups
+* Unknowns ? (separate category of unknown)
 ### HbA1C  (categorical with a threshold or continuous)
 * For admitted patients: last before admission in the time period
 * For non-admitted patients: last in the time period
-* Normal: Below 5.7%
-* Prediabetes: 5.7% to 6.4%
-* Diabetes: 6.5% or above
+* Continuous
+* Categorical : Normal- Below 5.7% / Prediabetes- 5.7% to 6.4% / Diabetes- 6.5% or above / Unknowns ? (separate category of unknown)
+
 
 # Predictors to use later:
 * BMI (categorical: underweight/normal/overweight/obese)
