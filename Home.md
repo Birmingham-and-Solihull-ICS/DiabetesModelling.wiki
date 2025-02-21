@@ -13,6 +13,11 @@ __Predictors:__ To be examined from the National Diabetes Audit (NDA) dataset, t
 __Exposure:__ Patient entered into the National Diabetes Audit with Type I diabetes.
 
 
+## Predictor treatments:
+
+* Smoking status set to 'current smoker' = TRUE / FALSE
+
+
 ## Data Sources:
 
 __Outcome:__ SUS Admitted Patient Care
