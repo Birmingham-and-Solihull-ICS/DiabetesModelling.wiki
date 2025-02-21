@@ -10,9 +10,16 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 * Gender (categorical)
 * Ethnicity (categorical)
 * HbA1C  (categorical with a threshold or continuous)
- 
+
 > For admitted patients: last before admission in the time period
+
 > For non-admitted patients: last in the time period
+
+> Normal: Below 5.7%
+
+> Prediabetes: 5.7% to 6.4%
+
+> Diabetes: 6.5% or above
 
 # Predictors to use later:
 * BMI (categorical: underweight/normal/overweight/obese)
