@@ -6,7 +6,7 @@ Categorical yes/No: Have they had an emergency admission with DKA as a primary d
 
 # Predictors to use now:
 ###  Age (categorical (age group) or continuous) 
-_RW/Chris_
+_Siti/Jolene-done distribution_
 * 5 years age bands
 * 10 years age bands
 * 5 years age bands up to 65, then 65+ 
@@ -19,7 +19,7 @@ _RW/Chris_
 * 5 groups
 * Unknowns ? (separate category of unknown)
 ### HbA1C  (categorical with a threshold or continuous) 
-_Siti/Jolene_
+_Siti/Jolene-done distrribution_
 * For admitted patients: last before admission in the time period
 * For non-admitted patients: last in the time period
 * Continuous
