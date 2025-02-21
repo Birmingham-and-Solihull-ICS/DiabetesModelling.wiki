@@ -27,6 +27,6 @@ This repository is a collaborative project from modelling Diabetic Ketoacidosis,
 
 ## Time Period:
 
-* __Exposure:__ In the NDA for 2023/24, EQ4.
+* __Exposure:__ In the NDA for 2022/23, EQ4.
 
 * __Outcome :__ In the APC for 2023/24.
